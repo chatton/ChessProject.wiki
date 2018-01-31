@@ -1,1 +1,1 @@
-Project Structure Page
+Project Structure Page. This is where we can design the structure of the project.
