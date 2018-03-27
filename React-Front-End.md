@@ -3,6 +3,12 @@ We initially decided to use html, jQuery & css as the front end. This quickly be
 
 Components Used.
 
+1. `<Header/>` displays the title and an inspirational message.
+
+2. `<FormComponent/>` Allows the user to enter username and password and sends login/register requests.
+
+
+
 1. `<LogoutButton/>` This component updates the state of the application to log the user out.
 
 2. `<NewGameButton/>` This component makes a GET request to the `chess/v1/newgame` endpoint and updates the current game id.
