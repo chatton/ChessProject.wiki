@@ -3,10 +3,14 @@ We initially decided to use html, jQuery & css as the front end. This quickly be
 
 Components Used.
 
+![form-header](https://github.com/chatton/ChessProject/blob/master/assets/images/form-header.PNG)
+
 1. `<Header/>` displays the title and an inspirational message.
 
 2. `<FormComponent/>` Allows the user to enter username and password and sends login/register requests.
 
+
+![components](https://github.com/chatton/ChessProject/blob/master/assets/images/components.PNG)
 
 
 1. `<LogoutButton/>` This component updates the state of the application to log the user out.
