@@ -1,5 +1,3 @@
-# Java Spring Boot Server
-
 We decided to use Spring Boot to host our HTTP Chess API. Using Spring MVC, we modelled a chess board and pieces; implemented the game logic and created several end points to allow clients to play chess using only HTTP.
 
 The Spring Boot application serves a React JS Single Page Application as the root resource `/`. This client application renders the model, and communicates with the server via HTTP requests.
