@@ -28,3 +28,5 @@ Components Used.
 7. `<SurrenderButton/>` This component sends a `/chess/v1/surrender` request.
 
 8. `<GameList/>` This component displays all the ongoing games of the player that is logged in.
+
+There is also a `<ChessApp/>` root component that holds all the other ones.
