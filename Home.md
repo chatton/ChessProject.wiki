@@ -8,9 +8,7 @@
 
 
 ### Introduction 
-    We have developed this chess game as part of our studies at Galway Mayo Institute of Technology. We are currently 
-    third year students of Software Development. The project is called Chess Online, although we have branched out in our 
-    development to include some more of the features available with the Spring framework, the platform we have used to 
-    make this game.
-
-    You need to take a few steps before you can run the game, installation steps to follow
+We have developed this chess game as part of our studies at Galway Mayo Institute of Technology. We are currently 
+third year students of Software Development. The project is called Chess Online, although we have branched out in our 
+development to include some more of the features available with the Spring framework, the platform we have used to 
+make this game.
