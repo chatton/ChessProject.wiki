@@ -9,7 +9,7 @@ Modern browser (latest Firefox or Chrome)
 
 # Technology Used and Why
 Spring Boot Framework / Java
-juint
+junit
 React JS / WebPack / Yarn
 Bootstrap /css / html5 & canvas / js / jquery
 Python 3 / unittest / pydoc
@@ -31,7 +31,9 @@ connected to a MySQL database
 Serving up a React JS app as the root resource
 Python bot that connects to the HTTP API as a user.
 
-# Design Methodology
+# Project Workflow
+
+We met up for between 5 and 8 hours every week as a team since we started the project, and also did additional work over the weekends.
 
 # Features of the Implementation
 
@@ -86,4 +88,5 @@ However, we had already made significant progress on the Spring Boot server, bef
 
 It was very difficult to determine where the project should finish, due to constantly wanting to improve the project and add new features.
 
-We enjoyed working on this challenging but rewarding project. 
+We enjoyed working on this challenging but rewarding project and we feel we've worked well as a team and accomplished the goals we had laid out for ourselves at the beginning of the project, and some that were not initially planned but were added during development.
+ 
