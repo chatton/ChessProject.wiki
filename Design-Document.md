@@ -35,16 +35,16 @@ Python bot that connects to the HTTP API as a user.
 
 # Features of the Implementation
 
-## Java Server
+### Java Server
 Provides various HTTP endpoints which facilitate managing chess games programmatically via HTTP.
 
-## React Front End
+### React Front End
 React js front end allows users to play and manage their on-going chess games via a convenient web application.
 
-## PyBot
+### PyBot
 The Python bot is a python CLI tool that interacts with the HTTP api via the requests library.
 
-## Docker
+### Docker
 
 A docker image and docker-compose file are available which will set up multiple containers running Chess Online.
 
@@ -76,7 +76,14 @@ The web application doesn't work correctly on mobile devices, this is due to the
 
 # Conclusions
 
-In terms of developing the front end, it would have been preferable to have used Node.js and Express.js to develop the backend instead of Spring Boot. Needing to restart the server any time a change was made to the UI slowed down development.
+We initially selected Chess as we wanted to challenge ourselves and make use of everything that we've learned so far. As the project progressed, we realised that we had to experiment and research various technologies to assist us.
+
+These technologies helped us to overcome aspects of the project that we weren't happy with. We had initially started our front end using jQuery, but this quickly became unmanageable, so we looked into more modern front end frameworks and settled on React.js. By the end of the project, we feel we've learned a lot about how modern front end JavaScript frameworks work, and how fast these frameworks evolve.
+
+Since we settled on React, it would have been preferable to have used Node.js and Express.js to develop the backend instead of Spring Boot. Needing to restart the server any time a change was made to the UI slowed down development.
+
+However, we had already made significant progress on the Spring Boot server, before even considering different front end options.
 
 It was very difficult to determine where the project should finish, due to constantly wanting to improve the project and add new features.
 
+We enjoyed working on this challenging but rewarding project. 
