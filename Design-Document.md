@@ -7,9 +7,9 @@ There is a React JS front end served as the root resource that allows you to pla
 # System Requirements
 Modern browser (latest Firefox or Chrome)
 
-# Technology Used
-- Spring Boot Framework
-- Java
+# Technologies Used
+- Spring Boot
+- Java 8
 - junit4
 - React JS
 - WebPack
@@ -25,8 +25,9 @@ Modern browser (latest Firefox or Chrome)
 - Hibernate
 - MySQL
 - Maven
-- photoshop
+- Photoshop
 - git/github
+- Docker
 
 # Architecture of the Solution
 
