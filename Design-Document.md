@@ -7,17 +7,26 @@ There is a React JS front end served as the root resource that allows you to pla
 # System Requirements
 Modern browser (latest Firefox or Chrome)
 
-# Technology Used and Why
-Spring Boot Framework / Java
-junit
-React JS / WebPack / Yarn
-Bootstrap /css / html5 & canvas / js / jquery
-Python 3 / unittest / pydoc
-Hibernate (Database)
-MySQL
-Maven
-photoshop
-git/github
+# Technology Used
+- Spring Boot Framework
+- Java
+- junit4
+- React JS
+- WebPack
+- Yarn
+- Bootstrap
+- Css
+- Html5 & canvas
+- js
+- jQuery
+- Python 3
+- unittest 
+- pydoc
+- Hibernate
+- MySQL
+- Maven
+- photoshop
+- git/github
 
 # Architecture of the Solution
 
